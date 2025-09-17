@@ -17,7 +17,7 @@ export default function SignupScreen() {
   const handleSignup = async () => {
     const { error } = await supabase.auth.signUp({ email, password });
     if (error) return Alert.alert("Erro", error.message);
-    Alert.alert("Sucesso", "Conta criada! Verifique seu email.");
+    Alert.alert("Parabéns", "Conta criada! Verifique seu email.");
     router.push("/LoginScreen");
   };
 
